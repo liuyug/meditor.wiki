@@ -18,9 +18,6 @@ Windows 字体
 :SimSun:        宋体，情形同上
 :Inconsolata:   等宽字体，中英文等宽
 
-.. image:: screenshot/monospace/Inconsolata.png
-    :width: 100%
-
 等宽英文字体演示
 ----------------
 12345678901234567890123456789012345678901234567890123456789012345678901234567890
@@ -93,7 +90,10 @@ https://msdn.microsoft.com/en-us/goglobal/bb688134.aspx
 
 https://github.com/Microsoft/BashOnWindows/files/1362006/Microsoft.YaHei.Mono.zip
 
-注册表：
+添加 FontLink，显示 Powerline Symbol::
+
+    reg.exe add "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\FontLink\SystemLink" /v "Microsoft YaHei Mono" /t REG_MULTI_SZ /d "Powerline Consolas.ttf,Powerline Consolas"
+
 
 Path:
 HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\FontLink\SystemLink
